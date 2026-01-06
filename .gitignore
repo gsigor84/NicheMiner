@@ -1,0 +1,23 @@
+# Environment Variables
+.env
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE Settings
+.idea/
+.vscode/
+
+# Bytecode
+__pycache__/
+*.pyc
+
+# Books (Copyrighted material)
+books/
+
+# Output Files (Keep the protocol, ignore the results)
+potential_niches.txt
+niches_for_*.txt
+final_business_plan.txt
